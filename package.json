@@ -110,6 +110,7 @@
   "scripts": {
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
+    "db:migrate": "prisma migrate deploy",
     "postinstall": "prisma generate"
   },
   "keywords": [],
